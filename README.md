@@ -17,7 +17,7 @@ Site: https://aere.network · Documentation: https://aere.network/docs/ · Canon
 | [aere-docs](https://github.com/AereNetwork2800/aere-docs) | Technical documentation of Aere Network. |
 | [aere-research](https://github.com/AereNetwork2800/aere-research) | Specifications (AIPs), proofs, test vectors and measurements behind Aere Network. |
 | [aere-contracts](https://github.com/AereNetwork2800/aere-contracts) | The smart contracts of Aere Network. Every address can be checked against the chain. |
-| [sdk-js](https://github.com/AereNetwork2800/sdk-js) | TypeScript SDK for Aere Network: contracts, ML-DSA accounts and the post-quantum precompiles. |
+| [sdk-js](https://github.com/AereNetwork2800/sdk-js) | TypeScript SDK for Aere Network: contracts, ML-DSA accounts and the post-quantum precompiles. `npm install @aerenetwork/sdk` |
 | [aere-cloud-sdk](https://github.com/AereNetwork2800/aere-cloud-sdk) | Client for the Aere Cloud API in JavaScript, Python, Go, Java and C#. |
 | [aere-quantum](https://github.com/AereNetwork2800/aere-quantum) | Self-hosted post-quantum security: TLS gateway, key management, certificate authority, secrets, crypto inventory. No dependencies. |
 | [aere-proof-of-software](https://github.com/AereNetwork2800/aere-proof-of-software) | Prove what was built, from which source, by whom and when. Post-quantum signatures and bills of materials. |
@@ -27,5 +27,8 @@ Site: https://aere.network · Documentation: https://aere.network/docs/ · Canon
 
 Count the classical signatures in any block header of chain 2800, with two commands and no account:
 see https://aere.network/post-quantum for the tool and the exact command.
+
+The full verifier also runs against a public mainnet endpoint that we do not operate:
+https://aere.network/blog-first-mainnet-endpoint-we-do-not-run.html
 
 Security reports: see SECURITY.md in each repository.
